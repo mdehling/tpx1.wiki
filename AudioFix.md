@@ -1,6 +1,4 @@
-## Update Kernel and Firmware
-
-### Add & Pin the Resolute Repository
+## Add & Pin the Resolute Repository
 Run these commands to add the repo and "pin" it. Pinning ensures that only the kernel is pulled, and your system won't accidentally upgrade to 26.04.
 
 ```bash
@@ -17,21 +15,21 @@ EOF
 sudo apt update
 ```
 
-### Update Kernel
+## Update Kernel
 Install the "Ubuntu-fied" 6.19 kernel from the Resolute repo.
 
 ```bash
 sudo apt install -t resolute linux-image-generic linux-headers-generic
 ```
 
-### Update Firmware
+## Update Firmware
 Install the provided SOF Firmware (Run this in the folder with the .deb)
 
 ```bash
 sudo apt install ./firmware-sof-signed_2025.12.2-1_all.deb
 ```
 
-### Buffer Underflow Workaround
+## Buffer Underflow Workaround
 
 This prevents the SoundWire clock from desyncing by ensuring the buffer never shrinks too small for the hardware to keep up.
 
@@ -47,4 +45,4 @@ context.properties = {
 EOF
 ```
 
-### Reboot!
+## Reboot!
